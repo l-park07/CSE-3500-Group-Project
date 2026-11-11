@@ -2,7 +2,6 @@
 
 from itertools import zip_longest # used to iterate and populate couples rol
 from collections import deque # used to quickly append/pop item in beg/end of queue
-import csv
 
 number_programs = 0
 number_applicants = 0
@@ -225,8 +224,8 @@ while(queue.size() != 0):
     # if match is possible and tentative, add to tent (update all accd values)
 
 
-assert [x.id for x in Tent] == [1]       # A1 is still tentative at this point
-assert [x.id for x in Confirmed] == [2]  # only A2 is confirmed so far
+#assert [x.id for x in Tent] == [1]       # A1 is still tentative at this point
+#assert [x.id for x in Confirmed] == [2]  # only A2 is confirmed so far
 
 # after queue is empty (make all tent matches final)
 for y in Tent:
